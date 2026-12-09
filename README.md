@@ -13,12 +13,12 @@ Saya membangun aplikasi web dari backend sampai frontend dengan **Laravel** dan 
 
 **Fullstack Developer · Kreasi Putra Hotama** · Juli 2026 – sekarang
 
-| Proyek | Yang saya kerjakan | Teknologi |
+| Proyek | Deskripsi sistem | Teknologi |
 |---|---|---|
-| **GasXpress** | Cicilan kredit, aturan biaya kredit dinamis, ongkos kirim komersial | TypeScript |
-| **Maureno** | CMS dan katalog furnitur, varian produk, upgrade paket, halaman inspirasi | Vue |
-| **YPI Finance** | Alur revisi dan persetujuan TOR, perbaikan bug | JavaScript |
-| **Jalyn** | Slot jadwal, validasi kategori dan kapasitas layanan | JavaScript |
+| **GasXpress** | Aplikasi web (PWA) layanan pengantaran tabung gas LPG, dari pemesanan hingga pengelolaan operasional | Go, React, TypeScript, MySQL |
+| **Maureno** | Platform penukaran voucher serah terima rumah dan katalog paket fit-out (furnitur, elektronik, smart home), dilengkapi CMS untuk admin | Nuxt 3, Laravel, MySQL |
+| **YPI Finance** | Sistem manajemen keuangan untuk yayasan, mencakup proses pengajuan dan persetujuan kegiatan | Laravel, Vue 3 |
+| **Jalyn** | Dashboard supervisor untuk memantau agen AI customer service di WhatsApp, mengelola program donasi, pesan massal, dan langganan layanan | React, Express, TypeScript, MySQL |
 
 <sub>Kode proyek di atas bersifat private.</sub>
 
@@ -51,6 +51,9 @@ Saya membangun aplikasi web dari backend sampai frontend dengan **Laravel** dan 
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
