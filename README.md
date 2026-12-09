@@ -11,7 +11,7 @@ Saya membangun aplikasi web dari backend sampai frontend dengan **Laravel** dan 
 
 ## 💼 Pengalaman Profesional
 
-**Fullstack Developer · Kreasi Putra Hotama** · 2026 – sekarang
+**Fullstack Developer · Kreasi Putra Hotama** · Juli 2026 – sekarang
 
 | Proyek | Yang saya kerjakan | Teknologi |
 |---|---|---|
